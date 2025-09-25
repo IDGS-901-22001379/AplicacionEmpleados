@@ -15,7 +15,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        Yael Lopez Mariano 
+        Yael Lopez Mariano ... 
         <div className="links">
           <NavLink to="/">Inicio</NavLink>
           <NavLink to="/empleados">Empleados</NavLink>

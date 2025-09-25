@@ -6,7 +6,7 @@ export default function Navbar() {
       <div className="container nav">
         <div className="brand">
           <div className="brand-badge" />
-          <span>Aplicación de Empleados</span>
+          <span>Empleados</span>
         </div>
         <ul className="nav-list">
           <li>

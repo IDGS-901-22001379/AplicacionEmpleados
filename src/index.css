@@ -66,3 +66,50 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+
+/* Navbar contenedor */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 14px;       /* 🔹 Menos padding vertical */
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;         /* 🔹 Tamaño de fuente más pequeño */
+}
+
+/* Logo + texto */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;         /* 🔹 Más pequeño */
+  font-weight: 600;
+}
+
+.navbar .logo .dot {
+  width: 14px;             /* 🔹 Reducido */
+  height: 14px;
+  border-radius: 50%;
+  background: #0ea5e9;     /* Azul */
+}
+
+/* Links */
+.navbar .links {
+  display: flex;
+  gap: 12px;               /* 🔹 Menor separación */
+}
+
+.navbar .links a {
+  padding: 4px 8px;        /* 🔹 Botones más compactos */
+  border-radius: 6px;
+  text-decoration: none;
+  color: #111;
+  transition: background 0.2s;
+}
+
+.navbar .links a.active {
+  background: #0f172a;
+  color: #fff;
+}
